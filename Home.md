@@ -1,7 +1,8 @@
 ![bc-advance-search/](https://ps.w.org/bc-advance-search/assets/banner-772x250.png)
 
 ***
-
+<a href="https://plugintests.com/plugins/bc-advance-search/latest"><img src="https://plugintests.com/plugins/bc-advance-search/wp-badge.svg"></a>
+<a href="https://plugintests.com/plugins/bc-advance-search/latest"><img src="https://plugintests.com/plugins/bc-advance-search/php-badge.svg"></a>
 # >  [Click Here To Download](https://wordpress.org/plugins/bc-advance-search/)
 
 ## About
